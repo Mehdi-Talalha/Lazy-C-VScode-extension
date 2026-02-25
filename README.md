@@ -29,24 +29,7 @@ A comprehensive VS Code extension for C programming with intelligent code assist
 - ✅ **Function Prototypes** - Automatic generation and management
 - ✅ **Code Completion** - Intelligent suggestions for C keywords and library functions
 - ✅ **Safety Checks** - Detects unsafe functions and memory issues
-
-### 📚 Library Reference
-- **Complete Coverage**: All standard C library functions (stdio.h, stdlib.h, string.h, math.h, time.h, ctype.h)
-- **Rich Documentation**: Function signatures, parameters, examples, and related functions
-- **Smart Search**: Quick access to any function documentation
-- **Hover Information**: Detailed info on hover over functions
-
-### 🛡️ Safety & Quality
-- **Unsafe Function Detection**: Warns about dangerous functions (gets, strcpy, etc.)
-- **Memory Safety**: Detects potential memory leaks and null pointer issues
-- **Smart Alternatives**: Suggests safer function alternatives
-- **Real-time Diagnostics**: Shows warnings as you code
-
-## Setup
-
-1. Install the extension from VS Code Marketplace
-2. Ensure you have a C compiler (GCC) installed and in your PATH
-3. Open any `.c` file to start using the features
+---
 
 ## Usage
 
@@ -84,10 +67,7 @@ A comprehensive VS Code extension for C programming with intelligent code assist
 | `Ctrl+Shift+M` | Insert main function |
 | `Ctrl+Shift+D` | Generate function documentation |
 
-## Requirements
 
-- VS Code 1.80.0 or higher
-- GCC compiler (for compile & run functionality)
 
 ## Extension Settings
 
@@ -95,20 +75,6 @@ A comprehensive VS Code extension for C programming with intelligent code assist
 - `c-helper.autoHeaders`: Enable/disable automatic header inclusion (default: true)
 - `c-helper.compilerPath`: Path to C compiler (default: 'gcc')
 
-## Changelog
-
-### [2.2.0] - 2024-02-24
-- 🎨 **UI Improvements**: Modern interface design
-- 📚 **Enhanced Documentation**: Better function references
-- 🛡️ **Safety Features**: Improved unsafe function detection
-- ⚡ **Performance**: Faster code completion and diagnostics
-- 🐛 **Bug Fixes**: Resolved issues with auto-features
-
-### [2.1.0] - 2024-02-20
-- ✨ **Initial Release**: Core C programming features
-- 📖 **Manual Pages**: Complete library reference
-- 🚀 **Auto Features**: Semicolons, headers, templates
-- ⚙️ **Compilation**: One-click compile and run
 
 ---
 
