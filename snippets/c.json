@@ -1,0 +1,24 @@
+{
+  "For loop (fori)": {
+    "prefix": "fori",
+    "body": ["for (int ${1:i} = 0; ${1:i} < ${2:count}; ${1:i}++) {", "\t$0", "}"],
+    "description": "Counted for-loop with index"
+  },
+  "malloc with NULL check": {
+    "prefix": "malloc_check",
+    "body": [
+      "${1:ptr} = malloc(${2:size});",
+      "if (${1:ptr} == NULL) {",
+      "\t${3:perror(\"malloc\");}",
+      "\treturn ${4:-1};",
+      "}",
+      "$0"
+    ],
+    "description": "malloc with NULL check and error handling"
+  },
+  "Debug printf": {
+    "prefix": "printf_dbg",
+    "body": ["printf(\"[%s:%d] %s\\\\n\", __FILE__, __LINE__, \"${1:message}\");"],
+    "description": "Debug printf with file and line"
+  }
+}
