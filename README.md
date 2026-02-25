@@ -85,8 +85,8 @@ MIT License
 ## Support
 
 - **Issues**: [GitHub Issues](https://github.com/mehdi1-T/Lazy-C-vscode-extension/issues)
-- **Contact**: [Mehdi Talalha](https://www.instagram.com/ska_zene/)
+- **Contact me**: [Mehdi Talalha](https://www.instagram.com/ska_zene/)
 
 ---
 
-**Made with ❤️ for C developers worldwide**
+**Made with ❤️ for C developers**
