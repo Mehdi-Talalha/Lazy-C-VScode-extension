@@ -4,7 +4,7 @@
 # [Lazy C Extension](https://marketplace.visualstudio.com/items?itemName=MehdiTalalha.lazy-c)
 
 
-<img src="https://raw.githubusercontent.com/mehdi1-T/Lazy-C-vscode-extension/main/assets/icon.png" width="128" height="128">
+<img src="https://raw.githubusercontent.com/zene-dev/Lazy-C-VScode-extension/main/assets/icon.png" width="128" height="128">
 
 <br>
 
@@ -84,7 +84,7 @@ MIT License
 
 ## Support
 
-- **Issues**: [GitHub Issues](https://github.com/mehdi1-T/Lazy-C-vscode-extension/issues)
+- **Issues**: [GitHub Issues](https://github.com/zene-dev/Lazy-C-VScode-extension/issues)
 - **Contact me**: [Mehdi Talalha](https://www.instagram.com/ska_zene/)
 
 ---
