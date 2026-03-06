@@ -6,7 +6,7 @@
 
 <img src="https://raw.githubusercontent.com/zene-dev/Lazy-C-VScode-extension/main/assets/icon.png" width="128" height="128">
 
-<br>
+<br>  
 
 [![Version](https://img.shields.io/badge/version-2.2.0-blue.svg)](https://marketplace.visualstudio.com/items?itemName=MehdiTalalha.lazy-c)
 [![Downloads](https://img.shields.io/badge/downloads-1k+-green.svg)](https://marketplace.visualstudio.com/items?itemName=MehdiTalalha.lazy-c)
