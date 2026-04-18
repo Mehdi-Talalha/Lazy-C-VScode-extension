@@ -1,12 +1,12 @@
 <div align="center">
 
-
 # [Lazy C Extension](https://marketplace.visualstudio.com/items?itemName=MehdiTalalha.lazy-c)
 
 
-<img src="https://raw.githubusercontent.com/zene-dev/Lazy-C-VScode-extension/main/assets/icon.png" width="128" height="128">
+<img src="https://raw.githubusercontent.com/Mehdi-Talalha/Lazy-C-VScode-extension/main/assets/icon.png" width="128" height="128">
 
-<br>  
+<br>
+<br>
 
 [![Version](https://img.shields.io/badge/version-2.2.0-blue.svg)](https://marketplace.visualstudio.com/items?itemName=MehdiTalalha.lazy-c)
 [![Downloads](https://img.shields.io/badge/downloads-1k+-green.svg)](https://marketplace.visualstudio.com/items?itemName=MehdiTalalha.lazy-c)
@@ -84,8 +84,8 @@ MIT License
 
 ## Support
 
-- **Issues**: [GitHub Issues](https://github.com/zene-dev/Lazy-C-VScode-extension/issues)
-- **Contact me**: [Mehdi Talalha](https://www.instagram.com/ska_zene/)
+- **Issues**: [GitHub Issues](https://github.com/Mehdi-Talalha/Lazy-C-VScode-extension/issues)
+- **Contact me**: [Mehdi Talalha](mailto:m.talalha@gmail.com)
 
 ---
 

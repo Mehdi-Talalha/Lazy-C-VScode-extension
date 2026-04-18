@@ -6,7 +6,7 @@
   "publisher": "MehdiTalalha",
   "icon": "assets/icon.png",
   "engines": { "vscode": "^1.80.0" },
-  "repository": { "type": "git", "url": "https://github.com/zene-dev/Lazy-C-VScode-extension" },
+  "repository": { "type": "git", "url": "https://github.com/Mehdi-Talalha/Lazy-C-VScode-extension" },
   "categories": ["Programming Languages", "Linters", "Snippets"],
   "license": "MIT",
   "keywords": ["c", "c programming", "auto semicolon", "header files", "gcc", "clang", "compilation", "c helper", "c reference", "code completion", "safety checks"],
